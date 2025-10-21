@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+.focus {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header {
+    padding: 30px 0;
+}
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+}
+.header > .container > .navigation {
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+
+.header-link {
+    /* margin-right: 74px; */
+}
+.header-link-logo {
+}
+.header-nav {
+    margin-left: 74px;
+    /* margin-right: 351px; */
+}
+.header-list {
+    /* display: flex;
+    align-items: center; */
+    list-style-type: none;
+    gap: 33px;
+}
+.header-list-item {
+}
+.header-item-link {
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    text-decoration: none;
+    color: #020407;
+    gap: 7px;
+}
+.header-others {
+    gap: 10px;
+}
+.header-others > button:nth-child(1) {
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: -2%;
+    padding: 13px 35px;
+    color: #010205;
+    border-radius: 35px;
+    background: none;
+    border: 1px solid #010205;
+}
+.header-others > button:nth-child(2) {
+    background: none;
+    border: none;
+}
+.header-others > button:nth-child(2):hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+.main {
+}
+.section-banner {
+    padding: 55px 0 65px 0;
+}
+.section-banner > .container {
+    display: flex;
+    justify-content: space-between;
+}
+.banner-left {
+    width: 700px;
+}
+.banner-left > h1 {
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 72px;
+    line-height: 110.00000000000001%;
+    letter-spacing: -3%;
+    color: #010205;
+    margin-bottom: 48px;
+}
+.banner-left > p {
+    width: 560px;
+    font-family: Plus Jakarta Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0%;
+    color: #878C91;
+    margin-bottom: 48px;
+}
+.banner-left > div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 94px;
+    gap: 56px;
+}
+.banner-left > div > button:nth-child(1) {
+    display: flex;
+    align-items: center;
+    border: none;
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: -2%;
+    background: #010205;
+    padding: 16px 32px;
+    border-radius: 32px;
+    color: #ffffff;
+    gap: 42px;
+}
+.banner-left > div > button:nth-child(2) {
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    color: #010205;
+    border: none;
+    background: none;    
+}
+.banner-left > ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+}
+.banner-left > ul > span {
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #010205;
+    margin-right: 64px;
+}
+.banner-left > ul > li:not(:last-child) {
+    margin-right: 28px;
+}
+
+.stats-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+
+.banner-right {
+    width: 590px;
+    height: 550px;
+    display: flex;
+    align-self: flex-end;
+}
+.top-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+}
+
+.half-circle {  
+    position: relative;
+    width: 300px;
+    height: 275px;
+    background: #d9d9d9;
+    border-radius: 100% 8px 20px 8px;
+}
+
+.circle-icon {
+    position: absolute;
+    top: -28px;
+    right: 40px;
+    width: 110px;
+    height: 110px;
+    background: black;
+    border-radius: 50%;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-icon::before {
+    content: url("../assets/icons/trending-up.svg");
+    color: #90EE90;
+    font-size: 28px;
+    transform: rotate(0deg);
+}
+
+.stat-card {
+    position: relative;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: flex-start;
+    background: #f2f2f2;
+    padding: 40px 24px;
+    border-radius: 20px;
+    width: 260px;
+    height: 280px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.stat-card h2 {
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 84px;
+    /* line-height: 150%; */
+    /* letter-spacing: -3%; */
+    
+}
+
+.stat-card p {
+    font-family: Plus Jakarta Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #5C5D5F;
+    /* margin-bottom: 50px; */
+}
+
+.progress-bar {
+    
+    position: absolute;
+    bottom: 30px;
+    width: 82%;
+    height: 6px;
+    background: #d9d9d9;
+    /* border-radius: 3px; */
+    /* overflow: hidden; */
+}
+
+.progress {
+    width: 70%;
+    height: 100%;
+    background: black;
+}
+
+.chart-card {
+    position: relative;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    background: url("../assets/images/moon.png"), #010205; /* linear-gradient(145deg, #000000, #1a1a1a)*/
+    background-position: left;
+    background-size: contain;
+    color: white;
+    border-radius: 20px;
+    width: 590px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    background-repeat: no-repeat;
+    /* padding: 48px 32px 0px 22px; */
+}
+.chart-card > div:nth-child(1) {
+    width: 280px;
+    padding: 50px 0 60px 30px;
+}
+
+.chart-card > div > p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 126%;
+    letter-spacing: -3%;
+    color: #FFFFFF;
+    margin-bottom: 32px;
+}
+.chart-card > div > p > span {
+    display: block;
+    width: 54px;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.chart-card h3 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: -2%;
+    color: #ffffff;
+    width: 280px;
+}
+
+.bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 170px;
+    position: absolute;
+    bottom: 0;
+    right: 22px;
+}
+
+.bar {
+    width: 70px;
+    /* background: #9be77c; */
+}
+
+.bar:nth-child(1) {
+    height: 56%;
+    background: #BAE289;
+}
+
+.bar:nth-child(2) {
+    height: 80%;
+    background: #99CF63;
+}
+
+.bar:nth-child(3) {
+    height: 100%;
+    background: #77B248;
+}
+
+.ideas {
+    padding: 70px 0;
+}
+.ideas > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.ideas > .container > h2 {
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 130%;
+    letter-spacing: -3%;
+    color: #010205;
+    width: 684px;
+}
+.ideas > .container > p {
+    font-family: Plus Jakarta Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0%;
+    color: #878C91;
+    width: 557px;
+}
+.works > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bx1 {
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 438px;
+    height: 382px;
+    border-radius: 30px;
+    color: #ffffff;
+    background-color: #010205;
+}
+.bx1 > div > h2 {
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 84px;
+    line-height: 150%;
+    letter-spacing: -3%;
+    
+}
+.bx1 > div > h2 > span {
+    color: #99CF63;
+}
+.bx1 > div > p {
+    font-family: Plus Jakarta Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 19px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #878C91;
+}
+.bx1 > div:nth-child(2) > button {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #C6C6C6;
+    border: none;
+}
+.bx1 > div:nth-child(2) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.bx1 > div:nth-child(2) > button:nth-child(5) {
+    width: 50px;
+    height: 50px;
+    background: none;
+}
+.bx2 {
+    width: 818px;
+    height: 382px;
+    border-radius: 30px;
+    background: #00000033;
+    position: relative;
+}
+.bx2 > h2 {
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 140%;
+    letter-spacing: 27%;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 160px 0;
+    /* justify-content: center; */
+    flex-direction: column;
+}
+.bx2 > .btn {
+    border: none;
+    background: none;
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+}
